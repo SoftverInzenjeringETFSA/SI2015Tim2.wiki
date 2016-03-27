@@ -21,4 +21,7 @@ Ovo je početna stranica projekta **Tima 2** iz predmeta **"Softverski inženjer
 - [Intervju sa naručiocem softvera](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/Intervju%20-%20Tim2.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/Intervju%20-%20Tim2.pdf))
 - [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/Ponuda.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/Ponuda.pdf))
 
+**Zadatak 2.** 
+- [SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/SRS.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/SRS.pdf))
+
 
