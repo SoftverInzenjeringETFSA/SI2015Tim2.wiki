@@ -26,7 +26,7 @@ Ovo je početna stranica projekta **Tima 2** iz predmeta **"Softverski inženjer
 
 **Zadatak 3.** 
 - [SRS v2.0](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/SRS%20v2.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/SRS%20v2.pdf))
-- [Korisnički interfejs (UI)](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/User%20Interface%20v1.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/User%20Interface%20v1.pdf))
+- [Korisnički interfejs (UI)](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/User%20Interface%20v2.0.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/User%20Interface%20v2.0.pdf))
 - [Dizajn sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/Dokument-dizajna-sistema.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/Dokument-dizajna-sistema.pdf))
 
 **Zadatak 4.** 
