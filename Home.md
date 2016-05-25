@@ -32,3 +32,5 @@ Ovo je početna stranica projekta **Tima 2** iz predmeta **"Softverski inženjer
 **Zadatak 4.** 
 - [Uputstvo za razvojni tim v2.0](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/blob/master/Documents/Uputstvo%20za%20instalaciju_v2.pdf) ([raw](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/raw/master/Documents/Uputstvo%20za%20instalaciju_v2.pdf))
 
+**Zadatak 5.** 
+- [Uputstvo za instalaciju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim2/tree/master/Instalacija)
